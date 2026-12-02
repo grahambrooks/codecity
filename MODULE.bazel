@@ -56,7 +56,7 @@ oci.pull(
 # Nginx Alpine for frontend
 oci.pull(
     name = "nginx_alpine",
-    digest = "sha256:a3554c0d0b48177b1413c26e01f695334428020d9df01243fbae3e11cfd17417",
+    digest = "sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae",
     image = "docker.io/library/nginx",
     platforms = ["linux/amd64"],
     tag = "alpine",
